@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini Ultra Studio",
+  "description": "An elite AI studio integrating Gemini 3 Pro, Imagen 4, and Veo 3.1 for cutting-edge text, image, video, and live voice creation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
